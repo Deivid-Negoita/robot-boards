@@ -1,0 +1,11 @@
+(version 1)
+# Fine-pitch land patterns (QFN, LGA) keep the datasheet pad gap between pads of the same part.
+(rule "pad to pad inside one footprint"
+  (constraint clearance (min 0.1mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Parent == B.Parent"))
+
+# Single-row pin headers are butted on the 2.54 mm grid to form one longer row, so their courtyards overlap by design.
+(rule "pin headers form one row"
+  (constraint courtyard_clearance (min 0mm))
+  (severity ignore)
+  (condition "A.Reference == 'J*' && B.Reference == 'J*'"))

@@ -25,6 +25,8 @@ Seven printed circuit boards I designed for competition robots, from a 10 mm tim
 
 All projects open in **KiCad 10**. They were drawn in KiCad 7 and migrated to the KiCad 10 file format, and every schematic passes the electrical rules check with zero errors. Power nets carry explicit power flags, unused pins carry no-connect markers, and regulator outputs are typed as power outputs, so the check reflects the real circuit.
 
+Each board folder carries its own `3d/` models, linked through `${KIPRJMOD}`, so the 3D viewer shows every part straight after cloning. The layouts follow a common 4-layer fab profile with 0.15 mm net clearance, 0.1 mm pad spacing inside fine-pitch QFN and LGA parts, and 0.05 mm solder mask expansion on those parts so the mask web between pins survives. Silkscreen is clipped clear of pads, mask openings and the board edge, and each board's `.kicad_dru` records the two project rules. The board design check runs with zero shorts, zero clearance faults and zero silkscreen collisions on all seven boards.
+
 To reproduce the renders and PDFs
 
 ```sh
