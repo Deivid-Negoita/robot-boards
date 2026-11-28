@@ -21354,7 +21354,7 @@
 			(at -0.975 2.275 270)
 			(size 0.24 0.24)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "/WAKEUP")
+			(net "unconnected-(U1-WAKEUP-PadL6)")
 			(pinfunction "WAKEUP")
 			(pintype "input")
 			(solder_mask_margin 0.102)

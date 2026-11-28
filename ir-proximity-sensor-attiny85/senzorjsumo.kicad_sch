@@ -5,6 +5,121 @@
 	(uuid "98dae788-3e13-4f80-b323-b62070a01263")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power flag, general"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "pwr"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ATTINY85-20MU:ATTINY85-20MU"
 			(pin_names
 				(offset 1.016)
@@ -2278,6 +2393,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "TSOP4840:TSOP4840"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 			)
@@ -2589,7 +2707,7 @@
 						(justify left bottom)
 					)
 				)
-				(text "VSS"
+				(text "VDD"
 					(at -0.508 -3.556 900)
 					(effects
 						(font
@@ -2598,7 +2716,7 @@
 						(justify left bottom)
 					)
 				)
-				(text "VDD"
+				(text "VSS"
 					(at 2.032 -3.556 900)
 					(effects
 						(font
@@ -2901,6 +3019,287 @@
 			(embedded_fonts no)
 		)
 	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 143.51 91.44 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c86ccd78-500d-4c62-8823-066d310e12de")
+			(property "Reference" "#FLG01"
+				(at 143.51 91.44 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 143.51 95.25 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 143.51 91.44 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 143.51 91.44 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 143.51 91.44 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		(pin "1"
+			(uuid "adee1f4f-fe04-4d70-b553-d4e5fd558efb")
+		)
+		(instances
+			(project "senzorjsumo"
+				(path "/98dae788-3e13-4f80-b323-b62070a01263"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 154.94 93.98 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be80c2f2-6d0d-49fa-8dc3-1f9389669a57")
+			(property "Reference" "#FLG02"
+				(at 154.94 93.98 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 158.75 93.98 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 154.94 93.98 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 154.94 93.98 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 154.94 93.98 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		(pin "1"
+			(uuid "b6d10efd-7963-4386-9982-bb352c18590a")
+		)
+		(instances
+			(project "senzorjsumo"
+				(path "/98dae788-3e13-4f80-b323-b62070a01263"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 93.98 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "925aaa68-658a-4534-b4d2-50b7c796d110")
+			(property "Reference" "#FLG03"
+				(at 93.98 125.73 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 97.79 125.73 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 93.98 125.73 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 93.98 125.73 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 93.98 125.73 0)
+				(hide yes)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		(pin "1"
+			(uuid "513e1266-2b79-4bbe-9cd5-93a76b8275a4")
+		)
+		(instances
+			(project "senzorjsumo"
+				(path "/98dae788-3e13-4f80-b323-b62070a01263"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 157.48 87.63) (xy 157.48 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fde8cf9-85e6-4f4a-bd53-a9308f82187f")
+	)
+	(wire
+		(pts
+			(xy 157.48 91.44) (xy 154.94 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce89333b-1856-4c4f-9128-992620c41a23")
+	)
+	(global_label "outputs"
+		(shape input)
+		(at 154.94 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4770fa41-47c1-429a-8aa7-3cad0c768998")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(junction
 		(at 154.94 91.44)
 		(diameter 0)
@@ -3063,16 +3462,6 @@
 		)
 		(uuid "ee5aa738-ddc2-4c23-a8f1-fff7aa92b45f")
 	)
-	(wire
-		(pts
-			(xy 154.94 91.44) (xy 154.94 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fafaaa36-c9ee-41d3-a3f1-79641b7d7bcf")
-	)
 	(global_label "output"
 		(shape input)
 		(at 172.72 113.03 180)
@@ -3110,30 +3499,6 @@
 		(uuid "30a2dc53-6f81-45c2-98d7-3bd2bf311454")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 97.8893 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "outputs"
-		(shape input)
-		(at 157.48 87.63 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8deb5ba1-9c88-404e-a0c1-eeb40bb1acec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.48 97.6907 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,7 +3625,7 @@
 		(fields_autoplaced yes)
 		(uuid "3b3e1f61-df05-4082-8cf9-9e66a7107874")
 		(property "Reference" "R1"
-			(at 147.32 85.09 90)
+			(at 147.32 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3270,7 +3635,7 @@
 			)
 		)
 		(property "Value" "100 ohm"
-			(at 147.32 87.63 90)
+			(at 147.32 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3565,7 +3930,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a0cd864-7137-4b4d-b353-dfaa28fbdaec")
 		(property "Reference" "C1"
-			(at 158.75 96.52 0)
+			(at 158.75 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3576,7 +3941,7 @@
 			)
 		)
 		(property "Value" "4.7 uF"
-			(at 158.75 99.06 0)
+			(at 158.75 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

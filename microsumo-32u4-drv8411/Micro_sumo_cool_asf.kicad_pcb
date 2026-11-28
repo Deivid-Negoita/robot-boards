@@ -8100,7 +8100,7 @@
 			(at -0.25 -1.5 90)
 			(size 0.3 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(IC1-NSLEEP-Pad15)")
+			(net "5V")
 			(pinfunction "NSLEEP")
 			(pintype "passive")
 			(uuid "99d056e3-f8e6-4472-839b-e910d098cb9a")
