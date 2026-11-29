@@ -5810,7 +5810,7 @@
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step"
 			(offset
-				(xyz -2.54 -1.27 0)
+				(xyz 2.54 1.27 0)
 			)
 			(scale
 				(xyz 1 1 1)
