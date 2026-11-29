@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "tof-sensor-attiny85-vl6180x")(type "KiCad")(uri "${KIPRJMOD}/tof-sensor-attiny85-vl6180x.pretty")(options "")(descr "Project library"))
+)

@@ -13,6 +13,6 @@ A complete robot controller on 20 x 20 mm and four layers, for the nanosumo clas
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `Nano_sumo.kicad_pro` opens the full project in KiCad 10
+- `nanosumo-32u4-drv8833.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/nanosumo-32u4-drv8833-top.png)

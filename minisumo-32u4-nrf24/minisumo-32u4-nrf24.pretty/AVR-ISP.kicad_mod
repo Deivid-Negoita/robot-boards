@@ -1,0 +1,153 @@
+(footprint "AVR-ISP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.529801 0 90)
+		(layer "F.SilkS")
+		(uuid "5e848760-85cc-47be-8002-10d79eb6c99f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "AVR-ISP"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9b54f14f-05b5-4d0a-aaf5-7a74bc0d6107")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8195d1e8-410e-43b0-bd8f-dce75204ae11")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd1b0590-3e82-4f91-b6c7-403cbccbcb4e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.81 -2.54)
+		(end 3.81 -2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a472464b-5dba-4fe6-8b3a-c0e48e50061c")
+	)
+	(fp_line
+		(start -3.81 2.54)
+		(end -3.81 -2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a245b2f0-570d-4616-89c2-abdb193d2a05")
+	)
+	(fp_line
+		(start 3.81 -2.54)
+		(end 3.81 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3cd55cba-97cb-42c7-a6fc-0c8030c755fb")
+	)
+	(fp_line
+		(start 3.81 2.54)
+		(end -3.81 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "48e1f6c5-5577-4369-9147-1f7ed08e5ff1")
+	)
+	(pad "GND" thru_hole circle
+		(at 2.54 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9e9dae98-8927-4c3f-ad03-5857e8f8d755")
+	)
+	(pad "MISO" thru_hole circle
+		(at -2.54 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2816926f-83b3-47ad-b950-319db4eacc98")
+	)
+	(pad "MOSI" thru_hole circle
+		(at 0 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5157c7d1-0461-4bc0-bd17-1e35938fb2ed")
+	)
+	(pad "RST" thru_hole circle
+		(at 2.54 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "60bc2531-2395-4ea1-a020-ac9a1ad1275e")
+	)
+	(pad "SCK" thru_hole circle
+		(at 0 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7d0afede-26f4-4803-be63-1fb25dffdc34")
+	)
+	(pad "VCC" thru_hole circle
+		(at -2.54 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "598c8ebf-a679-4be8-83da-95a60cbddca1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step"
+		(offset
+			(xyz -2.54 -1.27 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

@@ -1,0 +1,278 @@
+(footprint "Crystal_SMD_2012-2Pin_2.0x1.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SMD Crystal 2012/2 http://txccrystal.com/images/pdf/9ht11.pdf, 2.0x1.2mm^2 package")
+	(tags "SMD SMT crystal")
+	(property "Reference" "REF**"
+		(at -2.055687 0 270)
+		(layer "F.SilkS")
+		(uuid "573d65ff-6611-4969-a33c-a7027f1a13d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal_SMD_2012-2Pin_2.0x1.2mm"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "722b7a23-b82b-4514-b46f-5198580568f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d1a3611-8945-46d3-8b12-84a30c82bae7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Two pin crystal"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b566b47-4154-45ec-a615-2a753fdf807b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MFGR" "Abracon"
+		(at 252.61 -46.22 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9b53f55-60f4-474b-92e4-672ed4e0b1af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "ABS06-32.768KHZ-9-1-T"
+		(at 252.61 -46.22 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15e8fab9-8a97-4901-81f5-30446b8e75b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "rt1062-robot-controller.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.2 -0.8)
+		(end -1.2 0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb07e94e-7599-4c02-9ef8-7366e92def74")
+	)
+	(fp_line
+		(start -1.2 0.8)
+		(end 1.2 0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "875af0b7-7918-4f41-91cd-871a22b11f74")
+	)
+	(fp_line
+		(start 1.2 -0.8)
+		(end -1.2 -0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8fb213f-aca4-4db4-88ce-d3c0f42ff507")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.046667 0)
+		(stroke
+			(width 0.093333)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "876f7285-572f-4b20-b01c-8365c2d4a45e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.106667 0)
+		(stroke
+			(width 0.066667)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "2539371c-2b78-4e6e-9f56-b75a3679cb81")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.166667 0)
+		(stroke
+			(width 0.066667)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "cf5acf79-274f-4541-9154-eac58b0a6dd7")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Adhes")
+		(uuid "baa3c7fb-8dee-496b-a3e8-bac7143d7418")
+	)
+	(fp_line
+		(start -1.3 -0.9)
+		(end -1.3 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5b4829cf-1caa-4bbf-a9c2-98231f5b9ed0")
+	)
+	(fp_line
+		(start -1.3 0.9)
+		(end 1.3 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a90c7659-c0eb-485b-9779-6f8735bb3d74")
+	)
+	(fp_line
+		(start 1.3 -0.9)
+		(end -1.3 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dff6d257-c167-47d8-a72a-ddfb66b2c84f")
+	)
+	(fp_line
+		(start 1.3 0.9)
+		(end 1.3 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6f4aae50-be2d-4dd3-aeaf-5077b67d7f05")
+	)
+	(fp_line
+		(start -1 -0.6)
+		(end -1 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffbe0459-ad4c-485b-908e-e0c9a818b334")
+	)
+	(fp_line
+		(start -1 0.1)
+		(end -0.5 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c71a725e-cd46-4a96-bb33-6a7900a78963")
+	)
+	(fp_line
+		(start -1 0.6)
+		(end 1 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b372ef1-c7bb-4c59-9ed9-5e7081189307")
+	)
+	(fp_line
+		(start 1 -0.6)
+		(end -1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f657b49-a41f-4742-abac-8261aade0247")
+	)
+	(fp_line
+		(start 1 0.6)
+		(end 1 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ae6d9ad5-337f-4864-a0d6-a32f1280f6f7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d1841118-8083-44b6-b9c9-b0380ed59664")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.6 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c32331c2-3ee5-4410-94e2-fb7c6247197a")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.6 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "98e59204-0d98-485b-a238-3e890cc9a251")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_MicroCrystal_CC8V-T1A-2Pin_2.0x1.2mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

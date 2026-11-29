@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "minisumo-32u4-nrf24")(type "KiCad")(uri "${KIPRJMOD}/minisumo-32u4-nrf24.pretty")(options "")(descr "Project library"))
+)

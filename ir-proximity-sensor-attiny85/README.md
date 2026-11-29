@@ -13,6 +13,6 @@ A 19 x 18 mm, two-layer opponent detector for sumo robots. The ATtiny85 drives a
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `senzorjsumo.kicad_pro` opens the full project in KiCad 10
+- `ir-proximity-sensor-attiny85.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/ir-proximity-sensor-attiny85-top.png)

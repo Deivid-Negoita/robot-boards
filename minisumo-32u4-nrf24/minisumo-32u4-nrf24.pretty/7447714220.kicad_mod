@@ -1,0 +1,353 @@
+(footprint "7447714220"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "WE-PD_1030/105054")
+	(tags "Inductor")
+	(property "Reference" "REF**"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(uuid "ea9f558c-eca9-4832-8604-70e3dde9724d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "7447714220"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c90ea2ae-a500-4afb-9604-9c3cb64d1e76")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c78b8a4a-6cc3-4f8d-aaae-908880fa5cb0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Wurth WE-PD Series Shielded Wire-wound SMD Inductor 4.7 uH +/-30% 4A Idc"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d132708-7f2f-44a2-bd95-e27552c0b8d1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "5"
+		(at 345.31 149.9 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb56db71-442a-4454-8ee5-e43704fcbf50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Wurth Elektronik"
+		(at 345.31 149.9 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2466b39-534d-4032-a943-89c37b6a5bed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "7447713047"
+		(at 345.31 149.9 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f686f996-01c0-476c-935d-a5f9fe67065f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "710-7447713047"
+		(at 345.31 149.9 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a41e9ba-435a-4831-8a5d-d3c571ecf83b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/7447713047?qs=XJfXErqHgA7Gm5kgN0drCQ%3D%3D"
+		(at 345.31 149.9 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da4ef78c-85ed-4fb5-b931-d319bedae4b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.8 -0.2)
+		(end -5.8 -0.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6abdd3ae-c26a-4ce0-8922-8da5edd5e46a")
+	)
+	(fp_line
+		(start -5.8 0)
+		(end -5.8 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ecb2f7d-60fd-490e-a0a0-8a5f17b0b53e")
+	)
+	(fp_line
+		(start -5 -5)
+		(end 5 -5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65ef089d-e0c5-453a-af31-b6c7ae6d4007")
+	)
+	(fp_line
+		(start -5 -2.2)
+		(end -5 -5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e82b0c05-eeed-45f0-afb8-3df1f9730117")
+	)
+	(fp_line
+		(start -5 4.2)
+		(end -5 2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "46b7acba-a4a5-4d84-a877-5ced37764dde")
+	)
+	(fp_line
+		(start -4.2 5)
+		(end -5 4.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f0729af5-7c88-496f-8fcb-89626bc2c9d7")
+	)
+	(fp_line
+		(start 5 -5)
+		(end 5 -2.2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61f6ad4b-be72-46d9-ac32-cb43affa9bb6")
+	)
+	(fp_line
+		(start 5 2.2)
+		(end 5 3.6)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a5afd233-3e67-4344-917d-6184a57bd5fa")
+	)
+	(fp_line
+		(start 5 4.6)
+		(end 5 5)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d23c7bd1-0ffc-4f03-b15f-c51111820595")
+	)
+	(fp_line
+		(start 5 5)
+		(end -4.2 5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55533409-8ea0-4860-92e4-853f9078ad45")
+	)
+	(fp_arc
+		(start -5.8 -0.2)
+		(mid -5.7 -0.1)
+		(end -5.8 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b9c0b074-f5d3-46c7-917e-56d9ffe4d7e9")
+	)
+	(fp_arc
+		(start -5.8 0)
+		(mid -5.9 -0.1)
+		(end -5.8 -0.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "837c5450-a337-40ab-a4a0-315d2940ce2e")
+	)
+	(fp_line
+		(start -6.5 -6)
+		(end 6.5 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "69b05cc8-0558-4884-8002-f713f1897e7a")
+	)
+	(fp_line
+		(start -6.5 6)
+		(end -6.5 -6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b0a8020c-7840-4ce5-9041-a24fb34b467b")
+	)
+	(fp_line
+		(start 6.5 -6)
+		(end 6.5 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "92d42b96-34e0-4401-98ad-97a8b633d902")
+	)
+	(fp_line
+		(start 6.5 6)
+		(end -6.5 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e7aa9ce9-b819-4f9e-a236-7ab42b4583bb")
+	)
+	(fp_line
+		(start -5 -5)
+		(end -5 5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9fd8486c-f497-4c59-b035-6b50bea11fcd")
+	)
+	(fp_line
+		(start -5 5)
+		(end 5 5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "473a083e-72ca-4881-8054-37368f5038f2")
+	)
+	(fp_line
+		(start 5 -5)
+		(end -5 -5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "339e919e-7d87-44bd-bf54-5c12e08ca068")
+	)
+	(fp_line
+		(start 5 5)
+		(end 5 -5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac9d9561-34cb-484f-b23a-1e8b9f004749")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "0059256d-deb7-46da-8a97-afa6e4f517c5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.5 0)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "33f359b9-7089-480c-93a1-11f64065a2ae")
+	)
+	(pad "2" smd rect
+		(at 4.5 0)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "263627e9-3f59-48ac-a172-ef18a8fc4dd1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/7447713047.stp"
+		(offset
+			(xyz 0 0 0.6999999776)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

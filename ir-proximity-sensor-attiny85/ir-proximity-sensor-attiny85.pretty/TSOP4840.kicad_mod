@@ -1,0 +1,392 @@
+(footprint "TSOP4840"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.889642 0.45085 0)
+		(layer "F.SilkS")
+		(uuid "801ba254-cf1d-4b6c-a8b3-9168759f113b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TSOP4840"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6b963d87-ff93-4e33-9f28-d342d0b9be47")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0065968e-6c20-4ff9-bb7f-5f2b3f60d96d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "\n                        \n                            Remote Receiver Sensor 40.0kHz 45m Through Hole\n                        \n"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87104b1c-fb4b-426f-85dd-640ec16a253e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45a6bbea-3e02-43d7-8a6d-2c6f4c441ba0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/TSOP4840/Vishay/view-part/?ref=eda"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "67761afa-4425-4ad2-b1ae-0ebfb08483c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "Vishay Semiconductor Opto Division"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11391fcf-8e14-4da6-a00e-223a0937c978")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "TSOP4840"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2bb5662f-5c6c-4b77-a74a-6d2440183fe1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SIP-3 Vishay"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80583e20-a91e-4d8f-8865-a2d91d69b80e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cda8dad8-9d2d-4484-8174-29d73c18ef91")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/TSOP4840/Vishay/view-part/?ref=snap"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86fd1997-65a9-4899-aa9b-9743226689c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "ir-proximity-sensor-attiny85.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.81 -6.35)
+		(end 3.81 -6.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2079492e-766c-4604-ab4a-919a63d40037")
+	)
+	(fp_line
+		(start -3.81 0)
+		(end -3.81 -6.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b0349b06-e5d6-4877-8614-e4bc2ab6e3ed")
+	)
+	(fp_line
+		(start -3.81 0)
+		(end -3.81 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4c8502db-fe31-4254-b08a-247a3e3d93fe")
+	)
+	(fp_line
+		(start -3.81 1.905)
+		(end -2.54 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2c042147-8785-4dcf-81af-6f87a4187529")
+	)
+	(fp_line
+		(start -2.54 1.905)
+		(end -2.54 4.445)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04ff4e05-b91c-45cb-a54d-58edd6bd5480")
+	)
+	(fp_line
+		(start -2.54 1.905)
+		(end 0 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eaaa6c86-69d6-4c5e-b3e2-92f8819748a5")
+	)
+	(fp_line
+		(start 0 1.905)
+		(end 0 2.203823)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d36ef0bc-d014-4a5f-8f5c-19a126210263")
+	)
+	(fp_line
+		(start 0 1.905)
+		(end 2.54 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "03ba1247-7cd1-44a8-8974-b8bd9037c45d")
+	)
+	(fp_line
+		(start 0 3.548529)
+		(end 0 4.445)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4eac6241-8be4-4b7e-a765-80b9e7c3ad54")
+	)
+	(fp_line
+		(start 2.54 1.905)
+		(end 2.54 4.445)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "163e8a26-67f1-4d1a-8e7e-43a7965c56d2")
+	)
+	(fp_line
+		(start 2.54 1.905)
+		(end 3.81 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3cd16dc9-b7bf-494a-96f7-b68e8df5c59b")
+	)
+	(fp_line
+		(start 3.81 -6.35)
+		(end 3.81 -2.9)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "438131d9-f856-45c3-8cf3-8e830f06b756")
+	)
+	(fp_line
+		(start 3.81 -1.55)
+		(end 3.81 0)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9f4c9bdd-967c-41b2-86c6-0034c96e94e6")
+	)
+	(fp_line
+		(start 3.81 0)
+		(end -3.81 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d691680-6a2b-48d4-8ee6-6ae5aac6222f")
+	)
+	(fp_line
+		(start 3.81 1.905)
+		(end 3.81 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f71a2ec5-f2c5-44ef-9ec4-5973983dd95f")
+	)
+	(fp_arc
+		(start 0 -5.080001)
+		(mid 0.831197 -5.154895)
+		(end 1.27 -4.445)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "337a38e9-2941-426a-ac7e-0093a2a492b8")
+	)
+	(fp_circle
+		(center 0 -3.81)
+		(end 2.008 -3.81)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ba996f5b-d000-4405-b40d-c01e5489ada4")
+	)
+	(fp_text user "DAT"
+		(at -4.048 3.572 0)
+		(layer "F.SilkS")
+		(uuid "8ccf4357-2573-48c3-9e6f-a5e71e77605f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "VSS"
+		(at -1.058 4.572 0)
+		(layer "F.SilkS")
+		(uuid "49dacccf-ffe2-420e-8533-25d2177395bc")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.105)
+			)
+		)
+	)
+	(fp_text user "TSOP48"
+		(at -0.521 0.89385 0)
+		(layer "F.SilkS")
+		(uuid "a7dc7c84-d0ea-4104-a513-7f3faebce8f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "VDD"
+		(at 1.282 3.822 90)
+		(layer "F.SilkS")
+		(uuid "5ca696ee-1d73-4966-b0e0-13d123a4a450")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "DAT" thru_hole circle
+		(at -2.54 6.35)
+		(size 1.9304 1.9304)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "e5a3d935-b390-4b0d-9ce6-21db1c58d249")
+	)
+	(pad "VDD" thru_hole circle
+		(at 2.54 6.35)
+		(size 1.9304 1.9304)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "51a17538-4fa4-4ba9-a7cc-02c9784f0f60")
+	)
+	(pad "VSS" thru_hole circle
+		(at 0 6.35)
+		(size 1.9304 1.9304)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "ea82999a-35a9-4c07-a477-fd2c2a60fb0c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/OptoDevice.3dshapes/Vishay_MOLD-3Pin.step"
+		(offset
+			(xyz -2.54 -4 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 0)
+		)
+	)
+)

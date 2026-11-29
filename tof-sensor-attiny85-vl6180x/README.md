@@ -14,6 +14,6 @@ A 10 x 9 mm, two-layer time-of-flight sensor module, small enough to sit anywher
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `micro_sensor_cool_maze_maybe_probably.kicad_pro` opens the full project in KiCad 10
+- `tof-sensor-attiny85-vl6180x.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/tof-sensor-attiny85-vl6180x-top.png)

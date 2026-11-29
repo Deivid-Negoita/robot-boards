@@ -1,0 +1,316 @@
+(footprint "RQ3E075ATTB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "HSMT8_ 2022-2")
+	(tags "MOSFET (P-Channel)")
+	(property "Reference" "REF**"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0b76ce72-f575-4058-aa31-715129751d28")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RQ3E075ATTB"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ed637aeb-fc65-4f22-ac50-cedd0e009cf9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "53ff3da4-7339-403c-8656-c201504fb0cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Pch -30V -18A Middle Power MOSFET"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd53594b-0f81-48f0-8ebe-b0788d4013a4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "0.9"
+		(at 312.504 224.86 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a708753-bd7a-4a47-a98c-98c49ebb4299")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "ROHM Semiconductor"
+		(at 312.504 224.86 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5446ea8e-3ad4-4d2d-89b6-3dcde0cd922c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "RQ3E075ATTB"
+		(at 312.504 224.86 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5234aa9d-9279-4d7a-a691-6a92932fdbc1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "755-RQ3E075ATTB"
+		(at 312.504 224.86 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "269749dc-0499-4fc5-ba38-8ea079af1d1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/ROHM-Semiconductor/RQ3E075ATTB?qs=rIJz29C4buULPLwi2CN3Iw%3D%3D"
+		(at 312.504 224.86 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c66f2b2d-48f7-4316-8ec7-e95ab6503507")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "rt1062-robot-controller.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.975 2.1)
+		(end -0.975 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "016cd6de-4c16-4682-a2e9-cb3f68f2603d")
+	)
+	(fp_line
+		(start -0.975 2.2)
+		(end -0.975 2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d2f25398-15c8-4154-897b-3325fdae25a8")
+	)
+	(fp_arc
+		(start -0.975 2.1)
+		(mid -0.925 2.15)
+		(end -0.975 2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05cd4710-357a-417f-b4cb-b26392e66ecf")
+	)
+	(fp_arc
+		(start -0.975 2.2)
+		(mid -1.025 2.15)
+		(end -0.975 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5d03d293-5a4d-4070-9991-e1446ea3795b")
+	)
+	(fp_line
+		(start -2.6 -2.7)
+		(end 2.6 -2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ca869785-f8d4-4c4d-979b-5a5e9e662bb4")
+	)
+	(fp_line
+		(start -2.6 2.7)
+		(end -2.6 -2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a3b1b079-c44c-4245-92d4-a27cf228b06b")
+	)
+	(fp_line
+		(start 2.6 -2.7)
+		(end 2.6 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "619db6fe-d1b7-4d7c-be55-ca9a97bd73e5")
+	)
+	(fp_line
+		(start 2.6 2.7)
+		(end -2.6 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3e391b8-4bb8-433a-b20a-5a239aa6520b")
+	)
+	(fp_line
+		(start -1.6 -1.5)
+		(end 1.6 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "65729d8e-be75-4d40-90a3-dd37091ea34a")
+	)
+	(fp_line
+		(start -1.6 1.5)
+		(end -1.6 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f849bbdc-dbab-47eb-a0b5-fc5c67897ec6")
+	)
+	(fp_line
+		(start 1.6 -1.5)
+		(end 1.6 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d9d61c52-f847-44ae-88fa-d7ed5ba687a2")
+	)
+	(fp_line
+		(start 1.6 1.5)
+		(end -1.6 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7f8bf5dd-b2b1-476a-875a-6bc806cdb3ad")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "766e3713-ae9f-42dc-9375-5149d9fa4d96")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.975 1.45)
+		(size 0.47 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5046278a-e595-47e4-bdc2-16452f7a9a79")
+	)
+	(pad "2" smd rect
+		(at -0.325 1.45)
+		(size 0.47 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1838ec63-72e2-428f-9b38-7437fb589850")
+	)
+	(pad "3" smd rect
+		(at 0.325 1.45)
+		(size 0.47 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "63fc0d3d-127e-464c-b52a-9586755f4aba")
+	)
+	(pad "4" smd rect
+		(at 0.975 1.45)
+		(size 0.47 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "71258e73-5184-4659-9679-910656ce7dc5")
+	)
+	(pad "5" smd rect
+		(at 0.975 -1.425)
+		(size 0.47 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "84770c58-9a09-4d4b-8917-45fc0abc2c6c")
+	)
+	(pad "6" smd rect
+		(at 0.325 -1.425)
+		(size 0.47 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6190febb-8646-40db-b573-cea6641efbdd")
+	)
+	(pad "7" smd rect
+		(at -0.325 -1.425)
+		(size 0.47 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0aaae5f6-b115-465a-b4ac-86318d7ece50")
+	)
+	(pad "8" smd rect
+		(at -0.975 -1.425)
+		(size 0.47 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "649f3272-3a7a-4ac3-b2aa-8c67609c1742")
+	)
+	(pad "9" smd rect
+		(at 0 -0.225 90)
+		(size 1.85 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3f3a8073-876c-4309-9361-0ef0ba41c594")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/RQ3E075ATTB.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

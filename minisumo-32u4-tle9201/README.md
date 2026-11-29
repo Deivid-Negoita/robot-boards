@@ -14,6 +14,6 @@ A 56 x 23 mm, four-layer minisumo controller with two high-current motor drivers
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `Board.kicad_pro` opens the full project in KiCad 10
+- `minisumo-32u4-tle9201.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/minisumo-32u4-tle9201-top.png)

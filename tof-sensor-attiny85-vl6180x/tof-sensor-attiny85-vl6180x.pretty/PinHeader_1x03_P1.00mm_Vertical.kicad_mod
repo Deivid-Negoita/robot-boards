@@ -1,0 +1,233 @@
+(footprint "PinHeader_1x03_P1.00mm_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x03, 1.00mm pitch, single row")
+	(tags "Through hole pin header THT 1x03 1.00mm single row")
+	(property "Reference" "REF**"
+		(at 0 4.882381 270)
+		(layer "F.SilkS")
+		(uuid "309088b9-eb38-43ff-90b4-31fb91fd3b1c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "PinHeader_1x03_P1.00mm_Vertical"
+		(at 0.5283 12.3967 0)
+		(layer "F.Fab")
+		(uuid "d9ea5384-d1c6-41bf-80a9-9929dca6fe23")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e57aec1b-dfbd-4b3b-b775-efeee4b6265c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x03, script generated"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cf855038-8e76-4062-9ed8-ea4a0d8e29ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "tof-sensor-attiny85-vl6180x.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.60914 2.56)
+		(end -0.394493 2.56)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "53e018da-c6e4-4bcb-a27d-31fb7d708f84")
+	)
+	(fp_line
+		(start -0.595714 -0.685)
+		(end 0 -0.685)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "729301ca-f876-40f6-a36c-649018d1d951")
+	)
+	(fp_line
+		(start 0.394493 2.56)
+		(end 0.695 2.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ffba9928-c06b-4574-ac3e-23e4da6a775c")
+	)
+	(fp_line
+		(start 0.695 1.425131)
+		(end 0.695 2.56)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5b0b59b0-2210-408b-8b2e-cca375077c10")
+	)
+	(fp_line
+		(start -1.15 -1)
+		(end -1.15 3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d900898b-2f0a-4d49-863b-c4fd2c8d4769")
+	)
+	(fp_line
+		(start -1.15 3)
+		(end 1.15 3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "31209769-1cbc-4e87-b261-b370bd4ef6a3")
+	)
+	(fp_line
+		(start 1.15 -1)
+		(end -1.15 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f61090b-c6ba-44f0-9c3b-3b4dc3d23969")
+	)
+	(fp_line
+		(start 1.15 3)
+		(end 1.15 -1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7cc5b903-e1e7-49f1-a4a3-b1b21b9f2c3a")
+	)
+	(fp_line
+		(start -0.635 -0.1825)
+		(end -0.3175 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "81633e5a-c0c4-48d8-841c-d23ecfddbbdd")
+	)
+	(fp_line
+		(start -0.635 2.5)
+		(end -0.635 -0.1825)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2ef9c80-6e7d-49a7-b4c6-fd4d6ae720bf")
+	)
+	(fp_line
+		(start -0.3175 -0.5)
+		(end 0.635 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4a58889-e386-49ad-b9ad-979c8432a784")
+	)
+	(fp_line
+		(start 0.635 -0.5)
+		(end 0.635 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8525549-d416-4ebb-9cc0-54d8ac90e02a")
+	)
+	(fp_line
+		(start 0.635 2.5)
+		(end -0.635 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03282512-26d9-4016-b92a-113c4969b175")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1 270)
+		(layer "F.Fab")
+		(uuid "89ca1cde-85e4-4186-9c24-6415760b19c2")
+		(effects
+			(font
+				(size 0.76 0.76)
+				(thickness 0.114)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 0.85 0.85)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "113a015f-1e43-4c4e-b107-b0efbd413511")
+	)
+	(pad "2" thru_hole oval
+		(at 0 1)
+		(size 0.85 0.85)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "da49080f-a077-4893-9c21-b54f0aafbb44")
+	)
+	(pad "3" thru_hole oval
+		(at 0 2)
+		(size 0.85 0.85)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f82367ae-9a0b-4efa-a882-10b5e082281e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.00mm.3dshapes/PinHeader_1x03_P1.00mm_Vertical.step"
+		(hide yes)
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -15,6 +15,6 @@ An 80 x 31 mm, four-layer controller for a minisumo robot and a 2.4 GHz radio li
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `board.kicad_pro` opens the full project in KiCad 10
+- `minisumo-32u4-nrf24.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/minisumo-32u4-nrf24-top.png)

@@ -1,0 +1,262 @@
+(footprint "CAPAE660X770N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "WCAP-ASLI 6.3X7.7")
+	(tags "Capacitor Polarised")
+	(property "Reference" "REF**"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9b921157-b05c-4ea1-9390-47cea20d609c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "CAPAE660X770N"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "be30d440-eddd-4fb3-b659-29d36ab2c426")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55614bd0-84df-486d-bd93-c835e990fbb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Wurth Elektronik 100uF 35 V dc Aluminium Electrolytic Capacitor, WCAP-ASLI Series 2000h 6.3 (Dia.) x 7.55mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94599b8a-f01b-4d69-abfd-f7f5f174ec18")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "7.7"
+		(at 259.3 223.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ef3b9d4-0d78-4b79-9fc5-9f5fa83fd9b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Wurth Elektronik"
+		(at 259.3 223.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "219c54d5-51b5-45e2-93ef-b57c59ebbad6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "865080545012"
+		(at 259.3 223.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b3111ce-d8da-4a86-95f7-d1212cb77bf8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "710-865080545012"
+		(at 259.3 223.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34093c3b-ab0a-4781-aecf-be51ad28c36f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/865080545012?qs=0KOYDY2FL297tvB6LOdg5A%3D%3D"
+		(at 259.3 223.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b1e894e-6474-4e35-b0b3-ca8640d5fd93")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-tle9201.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.65 3.3)
+		(end 3.3 3.3)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ebae8c8-b72f-4cc8-841a-d8da98a859e1")
+	)
+	(fp_line
+		(start -4.625 -3.9)
+		(end 4.625 -3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1f2b5825-cda4-479e-8e9f-7afedf4edbd0")
+	)
+	(fp_line
+		(start -4.625 3.9)
+		(end -4.625 -3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cca1275f-194a-4a8f-8da5-7c7eda38a4c3")
+	)
+	(fp_line
+		(start 4.625 -3.9)
+		(end 4.625 3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d1ecc798-e72c-4d3e-8c85-c7eea150e865")
+	)
+	(fp_line
+		(start 4.625 3.9)
+		(end -4.625 3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "acc2bd92-4422-456e-b86b-10f9d970b8d2")
+	)
+	(fp_line
+		(start -3.3 -1.65)
+		(end -3.3 1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87274778-be3c-4f99-8b8a-7baef8ac078d")
+	)
+	(fp_line
+		(start -3.3 1.65)
+		(end -1.65 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ab592bb4-64cd-4964-99fc-a5510c047e91")
+	)
+	(fp_line
+		(start -1.65 -3.3)
+		(end -3.3 -1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4964145d-88f1-4211-8576-0aeea14abfc4")
+	)
+	(fp_line
+		(start -1.65 3.3)
+		(end 3.3 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6a382e25-2648-4f85-8820-ef8d3a50de51")
+	)
+	(fp_line
+		(start 3.3 -3.3)
+		(end -1.65 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9ec93c25-109a-441e-afbf-a22581915ef2")
+	)
+	(fp_line
+		(start 3.3 3.3)
+		(end 3.3 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "53c0b80f-08a3-4d24-9406-14bcb44c7716")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "b782580e-b44a-4cd9-a5c7-e8619478fb16")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.55 0 90)
+		(size 1.8 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "30c93bdd-a7c1-4589-b39c-3369e0bac6e6")
+	)
+	(pad "2" smd rect
+		(at 2.55 0 90)
+		(size 1.8 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14503c6c-2894-4e7b-a6cf-5b30e69ff9bc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/865080545012.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

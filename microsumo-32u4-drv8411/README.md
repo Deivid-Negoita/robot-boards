@@ -14,7 +14,7 @@ A 40 x 20 mm, four-layer controller with two rows of 0.1-inch pins, sized for a 
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `Micro_sumo_cool_asf.kicad_pro` opens the full project in KiCad 10
+- `microsumo-32u4-drv8411.kicad_pro` opens the full project in KiCad 10
 
 ## Build note
 

@@ -1,0 +1,956 @@
+(footprint "QFN50P400X400X80-21N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.175 -3.635 0)
+		(layer "F.SilkS")
+		(uuid "fb0f672d-4490-480b-a3a9-11db44e4238d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "QFN50P400X400X80-21N"
+		(at 9.7 3.635 0)
+		(layer "F.Fab")
+		(uuid "05d4e805-21e9-487d-8d90-003cad4d88f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "5e440e88-ba68-4b1c-918c-7b93ecda1e85")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" "\n                        \n                            AVR AVR® ATtiny, Functional Safety (FuSa) Microcontroller IC 8-Bit 20MHz 8KB (4K x 16) FLASH 20-QFN-EP (4x4)\n                        \n"
+		(at 330.42 -188.136 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "d88d8193-1a06-4372-9696-1edac9ed2c83")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "A_MAX" "0.8"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a0e31b9-cd64-4429-b094-359d407d6c08")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2f48e20-0ec7-434e-baba-e56c3a18d8c3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BALL_COLUMNS" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4d8e043-1ee3-4dff-8e71-e4dd9cbb42b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BALL_ROWS" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8a79e54-d577-4cd3-b070-2f3e87bdccb3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "BODY_DIAMETER" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5d48c8b-6007-464e-84b6-cd0e727cefb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "B_MAX" "0.3"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13b23708-35f7-43da-ac2d-3d515bd511c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "B_MIN" "0.18"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75760daa-7162-44ae-83e8-767ac951c5e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "B_NOM" "0.23"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdaef7c6-d1a8-4c59-aa3b-986be0c4cd6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/ATTINY85-20MU/Microchip/view-part/?ref=eda"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9837947-5862-4ed1-afef-4f0e3879fa0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "D2_NOM" "2.6"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cbe3ed8f-689c-49b5-86f7-261f6088df99")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DMAX" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1dc91be1-17fb-4f01-97fb-84c4f43b2ddf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DMIN" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "702faaea-54b3-4ecb-9cef-e8af763e68a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DNOM" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e056c38d-3280-448c-8ba0-59c659de758b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "D_MAX" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ce39b7d-58f8-4288-b3a5-a496372129ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "D_MIN" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1eca533f-68bc-4599-9c3c-3ac4cf917c35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "D_NOM" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34d5dd21-27ec-44aa-bce3-d50fbbe8b0f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "E2_NOM" "2.6"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30eddb66-402a-4f86-aa30-2be24b0fdfbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "EMAX" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6388fd0a-9875-443c-8031-395d9eba3adf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "EMIN" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2480f61-a763-4eee-a3cb-fc56008f4db3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "ENOM" "0.5"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9795e54c-d9fe-42d5-957e-740d47b56b9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "E_MAX" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7942252-e781-4596-b4db-6bf49df49750")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "E_MIN" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1efb7f5-ae20-4aba-a188-96da4de586e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "E_NOM" "4.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b3325804-e43c-4b8b-a9d9-38e9508599ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "IPC" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b8b8319-b580-4b66-b3ef-9f2e38b031dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JEDEC" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8dc0a49-94e6-445b-b36c-730ea6587403")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "L_MAX" "0.55"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6046c729-72e4-4a0b-9b54-3db7dd879cd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "L_MIN" "0.35"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2f99165-021e-44de-b202-3c203b64b7b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "L_NOM" "0.4"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3252dfad-74ac-464b-aa0b-fda5fa212e15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Microchip Technology"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a683a5a-3cb6-49c5-966e-8f241e46ffb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "Microchip"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49a60119-087f-4046-99a8-75f33972c96c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "ATTINY85-20MU"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1e331c5-9105-4078-90a5-26443fa9d380")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PACKAGE_TYPE" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01a7e0fa-cc0b-4b20-9531-df0b9aacfc60")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "B"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df63a4ec-608a-4d9d-8044-7c85a12ac2af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PINS" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c7f9f08-3692-4aef-b3b4-6ffe32f8d5ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PIN_COLUMNS" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de4bde54-9e05-463c-88f9-63005c00b2a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PIN_COUNT_D" "5.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6114b03-b8e7-41db-91c6-baedb17e3ebf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PIN_COUNT_E" "5.0"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1980e84-0707-41b3-aff7-651a496af86a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "QFN-20 Microchip"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4fc0c074-9b85-4e25-8aeb-2bf175e62c0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "893521c8-4a23-402a-b127-a25edbeb41c2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SNAPEDA_PACKAGE_ID" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "473f5589-856b-4ee6-82cf-2ddef7ff52f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "IPC 7351B"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25d74c87-dadd-4427-aee6-f3f44460b3fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/ATTINY85-20MU/Microchip/view-part/?ref=snap"
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29d004db-d8e8-411f-bde0-d6afefa2787c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "THERMAL_PAD" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4eadae0-7a21-426f-8d2a-bc25ca8ed409")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VACANCIES" ""
+		(at 330.42 -188.136 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b512db57-78bd-486a-9a68-1c991932b223")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "ir-proximity-sensor-attiny85.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2 -2)
+		(end -2 -1.45)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "333331e3-507e-4221-80f0-e97f3df69f35")
+	)
+	(fp_line
+		(start -2 -2)
+		(end -1.45 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5b569e3-20c8-443e-80dd-818d57fedb27")
+	)
+	(fp_line
+		(start -2 2)
+		(end -2 1.45)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dfeaf236-3ff1-47bf-afee-3d4072027adf")
+	)
+	(fp_line
+		(start -2 2)
+		(end -1.45 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a55453d1-335e-4a7a-b53a-468b5de4c711")
+	)
+	(fp_line
+		(start 2 -2)
+		(end 1.45 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c7bc582-74c7-4072-beff-36e952b87f00")
+	)
+	(fp_line
+		(start 2 -2)
+		(end 2 -1.45)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5f10a6d-22c5-46cd-b2e9-ea4b171963c7")
+	)
+	(fp_line
+		(start 2 2)
+		(end 1.45 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a360374d-fba2-4029-953f-89f3befa31ad")
+	)
+	(fp_line
+		(start 2 2)
+		(end 2 1.45)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c0add8a-b6dc-4f81-9e08-256af029496e")
+	)
+	(fp_circle
+		(center -3.005 -1)
+		(end -2.905 -1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "40defe57-cc02-4213-9549-99b55c98203f")
+	)
+	(fp_poly
+		(pts
+			(xy -0.82 -0.82) (xy 0.82 -0.82) (xy 0.82 0.82) (xy -0.82 0.82)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "e6faf71c-ead8-4c60-b2b8-8a92c1eba8c6")
+	)
+	(fp_line
+		(start -2.605 -2.605)
+		(end 2.605 -2.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9eb168be-994a-48f9-863c-88e251af7582")
+	)
+	(fp_line
+		(start -2.605 2.605)
+		(end -2.605 -2.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b6213f91-1d1b-4a50-be25-4602d3b3d1c2")
+	)
+	(fp_line
+		(start -2.605 2.605)
+		(end 2.605 2.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62728d9d-39bd-4ce0-9b04-f55bdd287aff")
+	)
+	(fp_line
+		(start 2.605 2.605)
+		(end 2.605 -2.605)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f897afa-7db7-4a60-94e1-0349bd36a128")
+	)
+	(fp_line
+		(start -2 2)
+		(end -2 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ff73525e-4b83-4891-933d-ef7f01f03d4f")
+	)
+	(fp_line
+		(start 2 -2)
+		(end -2 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad434379-4519-47cc-80e3-16679955f8cb")
+	)
+	(fp_line
+		(start 2 2)
+		(end -2 2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3165835e-732a-4c49-a978-b19175ff2582")
+	)
+	(fp_line
+		(start 2 2)
+		(end 2 -2)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "133bdc63-fe79-4e4d-a90d-93386c7ecbf5")
+	)
+	(fp_circle
+		(center -3.005 -1)
+		(end -2.905 -1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "65014e97-12c1-469b-9fcd-220d2f312f48")
+	)
+	(pad "1" smd roundrect
+		(at -1.91 -1)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "2828530b-34f8-4382-8cb3-248bcb7480ea")
+	)
+	(pad "2" smd roundrect
+		(at -1.91 -0.5)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "f2b1f038-fecf-41d8-858d-ef21b6e45c5b")
+	)
+	(pad "3" smd roundrect
+		(at -1.91 0)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "bad7d422-0098-4d82-b1ab-925b65df1414")
+	)
+	(pad "4" smd roundrect
+		(at -1.91 0.5)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "25faedda-7403-44fa-9254-4bca92b762ce")
+	)
+	(pad "5" smd roundrect
+		(at -1.91 1)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "4247126a-3341-4f8b-b409-14535f1c1f76")
+	)
+	(pad "6" smd roundrect
+		(at -1 1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "fc7b16c7-1392-4fa6-9404-ae5cfd7a42e6")
+	)
+	(pad "7" smd roundrect
+		(at -0.5 1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "609f3da5-7494-4c55-a7e6-10d23ba60158")
+	)
+	(pad "8" smd roundrect
+		(at 0 1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "93a52760-ef7e-4e69-bc03-c6f9b305b5bd")
+	)
+	(pad "9" smd roundrect
+		(at 0.5 1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "5d47ecd2-3803-4b29-af79-b450ee3d16b0")
+	)
+	(pad "10" smd roundrect
+		(at 1 1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "7abe6568-4ab2-4c49-aa76-bc31974f1344")
+	)
+	(pad "11" smd roundrect
+		(at 1.91 1)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "7ea91a98-8774-4943-a22c-335cc72202dd")
+	)
+	(pad "12" smd roundrect
+		(at 1.91 0.5)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "ae62d739-83b7-430e-8f58-23059cede34b")
+	)
+	(pad "13" smd roundrect
+		(at 1.91 0)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "229c2e0a-3614-46b5-85cc-75e4c5fb7b08")
+	)
+	(pad "14" smd roundrect
+		(at 1.91 -0.5)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "3a58bd9f-3c58-4153-b8ce-c80f167a7d0a")
+	)
+	(pad "15" smd roundrect
+		(at 1.91 -1)
+		(size 0.89 0.26)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "241b7638-607e-4223-a38e-77293e153854")
+	)
+	(pad "16" smd roundrect
+		(at 1 -1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "dbf5e90f-8935-433f-a302-98dbda5fd0b6")
+	)
+	(pad "17" smd roundrect
+		(at 0.5 -1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "1d5120f4-b174-4d92-98c4-953bc2819411")
+	)
+	(pad "18" smd roundrect
+		(at 0 -1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "3fe3e35d-8f28-44a3-857a-7e275f5e38bb")
+	)
+	(pad "19" smd roundrect
+		(at -0.5 -1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "8a336f59-d04e-43fa-b877-cb6a5c780422")
+	)
+	(pad "20" smd roundrect
+		(at -1 -1.91)
+		(size 0.26 0.89)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(solder_mask_margin 0.05)
+		(uuid "6a45faa1-7d01-4154-a90b-cb7bc884f536")
+	)
+	(pad "21" smd rect
+		(at 0 0)
+		(size 2.6 2.6)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.05)
+		(uuid "ed650972-668e-468f-bb4f-ca9155975a60")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

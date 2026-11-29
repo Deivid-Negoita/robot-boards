@@ -1,0 +1,183 @@
+(footprint "AVR-ISP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "f04e764c-4ebd-4a32-8f5e-ddbf6d9332ff")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.152399)
+			)
+		)
+	)
+	(property "Value" "AVR-ISP"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "32ea0af7-43d0-4023-862b-76e496cbf281")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cab9a4df-41c4-4f5c-b0ae-d32d5a2204b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae8d596e-2463-4bb9-8157-d0680c2d46da")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-tle9201.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.81 1.992156)
+		(end -3.81 -2.191373)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "83559ee9-74e3-419f-a836-4b140f3d64d4")
+	)
+	(fp_line
+		(start -3.013138 2.54)
+		(end -3.212353 2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "767df6e1-2244-4654-ae9c-d76e0c3b1c25")
+	)
+	(fp_line
+		(start -2.315883 -2.54)
+		(end -0.12451 -2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3c108c06-9a27-4153-8d5c-8dbf97f64a4e")
+	)
+	(fp_line
+		(start -1.568824 2.54)
+		(end -1.817844 2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "27b2d717-378e-4a4f-bf96-d0ba29268bae")
+	)
+	(fp_line
+		(start 0.473137 -2.54)
+		(end 3.31196 -2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "587e815b-f332-4e81-bf6e-257fb5a14b20")
+	)
+	(fp_line
+		(start 3.81 -2.041961)
+		(end 3.81 2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6054ab1c-a306-4e3f-a53e-3c5d1a459b94")
+	)
+	(fp_line
+		(start 3.81 2.54)
+		(end -0.323726 2.54)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fe93474f-54ab-4205-bc1b-9f5af7cb32f1")
+	)
+	(pad "GND" thru_hole circle
+		(at 2.54 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ad88b7c1-17e1-44e3-a0d3-c59e534f47d5")
+	)
+	(pad "MISO" thru_hole circle
+		(at -2.54 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3dcac250-d02b-49be-bfae-89b5c24063d5")
+	)
+	(pad "MOSI" thru_hole circle
+		(at 0 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "761a7e17-99c4-4601-bc24-77d2ff86f973")
+	)
+	(pad "RST" thru_hole circle
+		(at 2.54 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8bb82969-bdc4-4d54-a365-4e472fc94e03")
+	)
+	(pad "SCK" thru_hole circle
+		(at 0 1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a4233a17-4f6d-46bf-9760-44fd7d073f30")
+	)
+	(pad "VCC" thru_hole circle
+		(at -2.54 -1.27)
+		(size 1.308 1.308)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3b58bfa4-851d-47ee-bc94-c83bb6ecf0df")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step"
+		(offset
+			(xyz -2.54 -1.27 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

@@ -1,0 +1,261 @@
+(footprint "DIOM5127X229N"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DO-214AC ( S MA)-")
+	(tags "Schottky Diode")
+	(property "Reference" "REF**"
+		(at 5.725348 3.638458 0)
+		(layer "F.SilkS")
+		(uuid "834b80bb-769f-4ce1-bada-ecc060a9ceb3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "DIOM5127X229N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6feef842-8265-4949-a6a4-72cf70ac18e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5a8a7edc-317e-40d2-9060-6b376e296bab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Schottky Diodes & Rectifiers 3.0 Amp 40 Volt High Current Density Surface Mount Schottky Rectifier"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a57df250-74c0-4221-9b17-f5debeb59dcd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "2.29"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2867b37a-c35e-417d-af9a-a40abb38b791")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Vishay"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87f93eab-f240-43d5-b3ec-b7aaf3606b10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "SSA34-E3/61T"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcb3d8fd-d632-4b4b-b147-1332937d9d5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "625-SSA34-E3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be70fb0f-72de-4e45-bf3e-6337e890a7ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-General-Semiconductor/SSA34-E3-61T?qs=x2jpVgRnAtPW9C9mh7MStw%3D%3D"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "201a0631-3176-47eb-9d09-ddbc28ffc385")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.552 1.332)
+		(end 2.304233 1.332)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5649fb6a-8bdf-4815-836b-062435c629ca")
+	)
+	(fp_line
+		(start 2.303064 -1.332)
+		(end -2.825 -1.332)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2383d8b9-66a0-45a9-b5b8-72860c3cf9bf")
+	)
+	(fp_line
+		(start -3.4 -1.645)
+		(end 3.4 -1.645)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c71ea4da-ff3e-41a4-9dbe-613caaf3f076")
+	)
+	(fp_line
+		(start -3.4 1.645)
+		(end -3.4 -1.645)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e38930ee-d2df-480d-a678-d541648837c9")
+	)
+	(fp_line
+		(start 3.4 -1.645)
+		(end 3.4 1.645)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f7ee6f1a-ad09-46c2-b125-6047fb1a9121")
+	)
+	(fp_line
+		(start 3.4 1.645)
+		(end -3.4 1.645)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c302d886-5c56-4a6d-852d-4cbfbbd7406b")
+	)
+	(fp_line
+		(start -2.552 -1.332)
+		(end 2.552 -1.332)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87486ad2-f958-4b3d-a433-16883a054bcd")
+	)
+	(fp_line
+		(start -2.552 -0.558)
+		(end -1.778 -1.332)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f338930-ad88-4dec-aadd-c846450251e3")
+	)
+	(fp_line
+		(start -2.552 1.332)
+		(end -2.552 -1.332)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54c15af8-1a2c-4a90-b76e-0065683bd242")
+	)
+	(fp_line
+		(start 2.552 -1.332)
+		(end 2.552 1.332)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0cff356f-14d9-4fe0-88cc-ccdf6f85ee7d")
+	)
+	(fp_line
+		(start 2.552 1.332)
+		(end -2.552 1.332)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bb039fd6-1e5f-4d8c-80cf-e0110728c08e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4207db16-68a4-479c-9f2f-7e62409fb18f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.05 0 90)
+		(size 1.55 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dd21a3aa-b6e5-4e11-8383-90057186f138")
+	)
+	(pad "2" smd rect
+		(at 2.05 0 90)
+		(size 1.55 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "658ce2fa-bccd-495d-b022-cd6d347e11b9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/SSA34-E3_61T.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

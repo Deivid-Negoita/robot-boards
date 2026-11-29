@@ -1,0 +1,242 @@
+(footprint "T491A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "T491A-1")
+	(tags "Capacitor Polarised")
+	(property "Reference" "REF**"
+		(at 5.369464 3.550192 180)
+		(layer "F.SilkS")
+		(uuid "9e08bdd6-3111-4181-83c7-81c622b3c190")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "T491A"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "436d6307-37f9-4508-bd0c-36754d9137b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "053f74f9-5071-4800-b5c5-17219a0e1ea4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "T491, Tantalum, MnO2 Tantalum, Commercial Grade, 10 uF, 10%, 16 VDC, 125C, -55C, 85C, SMD, MnO2, Molded, 6 % , 3 Ohms, 1600 nA, 58.6 mg, 3216, 1.6mm, Height Max = 1.8mm, 2000, 156  Weeks"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5dcd162b-26a8-4805-815f-52c707dfb3fc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "1.8"
+		(at 240.32 158.56 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcbb9a17-70dc-47bc-82ca-43a2e3201bcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "KEMET"
+		(at 240.32 158.56 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff3acc7e-1704-45fc-bb96-ce3625737a87")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "T491A106K016AT"
+		(at 240.32 158.56 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f801820-7d92-479e-accc-bc9ece2dcd74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "80-T491A106K016"
+		(at 240.32 158.56 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd4d0ebd-6fec-4406-af74-23e3da69a415")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/T491A106K016AT?qs=hg06hKRDeG1uMktjT%252BG2VQ%3D%3D"
+		(at 240.32 158.56 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b324457-a461-4d3b-8217-5ba5e2d6e347")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -2.66 0)
+		(end -2.66 0.05)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "321a6ce3-875c-48d0-9384-4a0f776a1609")
+	)
+	(fp_line
+		(start -3.01 -1.8)
+		(end 3.01 -1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1798d697-3d8a-45c9-af85-17f086dc9cd5")
+	)
+	(fp_line
+		(start -3.01 1.8)
+		(end -3.01 -1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c4a37df-3a00-428d-b4b7-dc5342eed948")
+	)
+	(fp_line
+		(start 3.01 -1.8)
+		(end 3.01 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b3864116-0b6d-436f-810d-b9c3d15db493")
+	)
+	(fp_line
+		(start 3.01 1.8)
+		(end -3.01 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bc8b650b-bdb4-451b-a567-90e5dd09b73d")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end 1.6 -0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0285dc77-af0c-4e48-a7a7-c812e0de8970")
+	)
+	(fp_line
+		(start -1.6 0.8)
+		(end -1.6 -0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16c163db-6ed3-4ece-ba86-f955a1704758")
+	)
+	(fp_line
+		(start 1.6 -0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "88f7fb7e-1a9a-40ca-83b1-1219f935ad3f")
+	)
+	(fp_line
+		(start 1.6 0.8)
+		(end -1.6 0.8)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "643f061c-dd18-4d8b-a172-0b445451ecb0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d471eabe-233c-49f2-a9e0-7cb80b45f9ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.31 0 90)
+		(size 1.23 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9bae1825-844c-4d53-9157-c13a310d0cf8")
+	)
+	(pad "2" smd rect
+		(at 1.31 0 90)
+		(size 1.23 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e9ddb89-841d-49f2-abbf-fe5a6ef81c27")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/T491A106K016AT.stp"
+		(offset
+			(xyz -1.570000029 -0.8999999626 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

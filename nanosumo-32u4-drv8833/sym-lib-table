@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "nanosumo-32u4-drv8833")(type "KiCad")(uri "${KIPRJMOD}/nanosumo-32u4-drv8833.kicad_sym")(options "")(descr "Project library"))
+)

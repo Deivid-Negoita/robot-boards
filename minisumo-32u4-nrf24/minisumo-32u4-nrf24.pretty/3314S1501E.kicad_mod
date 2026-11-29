@@ -1,0 +1,297 @@
+(footprint "3314S1501E"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3314S-1-501E-1")
+	(tags "Variable Resistor")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "3162163b-6ffb-4dcc-b51c-81d647453ecc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "3314S1501E"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "00a98b4d-0c13-407d-a423-b6620461a60a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ed94729-9e8c-4f67-b2ae-7654f8167990")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Trimmer Resistors - SMD 4MM SQ TRIMPOT 10K ST CERMET SMD"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f4d1008-8331-42a6-b974-96afa688e39e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "4.5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "685da748-925e-47f4-800b-d422aaad14c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "Bourns"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ccb45d6-be4a-440e-a161-933ecb40d637")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "3314S-3-103E"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d39df3b-8730-4c15-8d10-df55c95c257e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "652-3314S-3-103E"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "134cbbdb-6365-4ec1-afe2-4fa6474822c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/3314S-3-103E?qs=eMs2xm4pPCJl6MbH8e13Hg%3D%3D"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b39aeca-06ef-4809-b3b4-1c9490108dcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.505 2.805)
+		(end -1.15 2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "172315dd-e6dd-424d-a6ca-be032286e3ce")
+	)
+	(fp_line
+		(start -2.5 -2.805)
+		(end -2.505 2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fa14afc0-8d74-4277-9da4-e0540724f3b9")
+	)
+	(fp_line
+		(start -2 -2.805)
+		(end -2.5 -2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "833ae56d-6e82-433a-a6df-24f25a109a2e")
+	)
+	(fp_line
+		(start 2 -2.805)
+		(end 2.5 -2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a13e275b-954b-4997-9113-e20688575b8a")
+	)
+	(fp_line
+		(start 2.5 -2.805)
+		(end 2.5 2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca39fa3c-043f-4a45-9ca1-d1665fe88919")
+	)
+	(fp_line
+		(start 2.5 2.805)
+		(end 1.15 2.805)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2bb99da1-d70c-4ccf-9165-aef1afbd9774")
+	)
+	(fp_line
+		(start -3.505 -3.9)
+		(end 3.505 -3.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3023b30c-8940-417b-897f-68b9e4ab231f")
+	)
+	(fp_line
+		(start -3.505 3.9)
+		(end -3.505 -3.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bb8b7bc6-6736-47e6-90ac-b927c671b44f")
+	)
+	(fp_line
+		(start 3.505 -3.9)
+		(end 3.505 3.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "69798593-e71d-4364-af32-94890c9ae194")
+	)
+	(fp_line
+		(start 3.505 3.9)
+		(end -3.505 3.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "958b74a9-35b8-4e16-a488-71745dc5aaa6")
+	)
+	(fp_line
+		(start -2.505 -2.805)
+		(end 2.505 -2.805)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3c490e75-25cc-4963-a84d-21fa33a4ba05")
+	)
+	(fp_line
+		(start -2.505 2.805)
+		(end -2.505 -2.805)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8c4d6466-bd65-4cd9-ad7d-2738774117eb")
+	)
+	(fp_line
+		(start 2.505 -2.805)
+		(end 2.505 2.805)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd9e4594-8baf-432e-af80-4e21c035a983")
+	)
+	(fp_line
+		(start 2.505 2.805)
+		(end -2.505 2.805)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "90d59d64-31d4-4c47-9d40-d1341f8cf3c3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d0b4a65b-925a-44ce-b83e-d7cce7e757bd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 1.15 -2.025)
+		(size 1.2 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8030d744-d983-4e07-91ec-0a77ea458ef1")
+	)
+	(pad "2" smd rect
+		(at 0 2.025)
+		(size 1.6 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "648f7418-f402-48c2-a3f3-d7d56082e31e")
+	)
+	(pad "3" smd rect
+		(at -1.15 -2.025)
+		(size 1.2 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a826f45e-b24e-4adb-8c77-55558ef9ba72")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/PVG3A103C01R00--3DModel-STEP-56544.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

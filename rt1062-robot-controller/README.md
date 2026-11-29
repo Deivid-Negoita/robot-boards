@@ -16,7 +16,7 @@ A 139 x 30 mm, four-layer controller for a multi-motor robot, built around the N
 ## Files
 
 - [`schematic.pdf`](schematic.pdf) for reading without KiCad
-- `placa opium.kicad_pro` opens the full project in KiCad 10
+- `rt1062-robot-controller.kicad_pro` opens the full project in KiCad 10
 
 ![Top view](../docs/rt1062-robot-controller-top.png)
 

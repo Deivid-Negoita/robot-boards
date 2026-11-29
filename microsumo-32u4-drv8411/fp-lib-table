@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "microsumo-32u4-drv8411")(type "KiCad")(uri "${KIPRJMOD}/microsumo-32u4-drv8411.pretty")(options "")(descr "Project library"))
+)

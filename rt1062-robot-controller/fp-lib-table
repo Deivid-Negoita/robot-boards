@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rt1062-robot-controller")(type "KiCad")(uri "${KIPRJMOD}/rt1062-robot-controller.pretty")(options "")(descr "Project library"))
+)

@@ -1,0 +1,450 @@
+(footprint "MOLEX_47346-0001"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.481 -0.943 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "515622a1-ad32-4b63-a7b6-d5f11b3b111c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MOLEX_47346-0001"
+		(at 6.16 -5.135 180)
+		(layer "F.Fab")
+		(uuid "e16a6e9d-1caf-41c1-a725-3ef940ca4c7d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9aa1ca9-2367-4895-9abd-bc749898f039")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "\nConn Data USB Micro B w/Flange SMT Bottom Mnt LF | Molex Incorporated 47346-0001\n"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1c3d030-6f53-4216-8e8f-69bb039c5b8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Availability" "In Stock"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e0fadf0-54b4-41a6-b661-6c7836b6967b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/47346-0001/Molex/view-part/?ref=eda"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4bf481e2-e6f0-4d34-acd2-8ed8777359d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Molex"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cec963f4-cbfd-4c97-9ea5-1e589dfbc521")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MAXIMUM_PACKAGE_HEIGHT" "2.94 mm"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae0adad9-7bfb-4782-927c-063cea15b8cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MF" "Molex"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af35ed03-b973-4457-9a0c-34bf193011eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "47346-0001"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f1cf13a-fe82-41e5-9d46-f45aa982acf9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "E"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "adda23c1-9364-44ec-a1f5-b3f45461282a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "None"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aa7fdd9e-b293-44d7-b7c0-e799033a9594")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "190efea0-b2b4-4290-85a6-0ad5a1b62d07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=53503&manufacturer=Molex&part_name=47346-0001&search_term=None"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "986d365e-94fd-485b-8b3c-e5ae7233f671")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1f3a3c2-ff24-47cd-b80a-5f65aac98bc9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/47346-0001/Molex/view-part/?ref=snap"
+		(at 7.785 239.451 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15ed0c79-de46-434e-be67-f848cc247b9b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "microsumo-32u4-drv8411.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.75 -2.85)
+		(end -3.75 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e5d488d8-1a19-42d9-bc53-e58ed264e21c")
+	)
+	(fp_line
+		(start -3.75 -2.85)
+		(end -3.52 -2.85)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85b2bd78-3c70-4754-93aa-b5296d2b9425")
+	)
+	(fp_line
+		(start 3.75 -2.85)
+		(end 3.52 -2.85)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca98d64c-46ea-4020-a755-36425597b433")
+	)
+	(fp_line
+		(start 3.75 -2.85)
+		(end 3.75 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6d6ecca-70b4-4840-9155-fb132c1a5b92")
+	)
+	(fp_arc
+		(start -1.206499 -4.064539)
+		(mid -1.323932 -4.002905)
+		(end -1.393502 -4.064539)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b937825e-918b-412a-979d-2bdb46a94504")
+	)
+	(fp_line
+		(start -4.45 -3.6)
+		(end 4.45 -3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e3463a94-392b-4440-8ac8-668331ff757a")
+	)
+	(fp_line
+		(start -4.45 2.83)
+		(end -4.45 -3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd5eb428-ce7a-4040-8745-bba5ed073b9a")
+	)
+	(fp_line
+		(start 4.45 -3.6)
+		(end 4.45 2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cfb7a79c-709f-4e96-8399-2c8655727f3c")
+	)
+	(fp_line
+		(start 4.45 2.83)
+		(end -4.45 2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "127bbb2d-97f0-403a-b0b7-cb6868fb34d5")
+	)
+	(fp_line
+		(start -6 1.45)
+		(end 6 1.45)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "264ee170-1d1d-48f3-913b-25f32d0aaa25")
+	)
+	(fp_line
+		(start -3.75 -2.85)
+		(end 3.75 -2.85)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e6ba577-1524-400b-95d2-6742d80f25c9")
+	)
+	(fp_line
+		(start -3.75 2.58)
+		(end -3.75 -2.85)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "69f67f5c-f190-4096-930b-11f3b03c1466")
+	)
+	(fp_line
+		(start 3.75 -2.85)
+		(end 3.75 2.58)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "672cd311-854b-49b5-b1ee-6ae1567e4a83")
+	)
+	(fp_line
+		(start 3.75 2.58)
+		(end -3.75 2.58)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ccdfe06-1d6e-4725-988d-e064b10d3521")
+	)
+	(fp_circle
+		(center -1.3 -4.1)
+		(end -1.2 -4.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e8d2de9f-4f9f-43c2-9991-c08dd2dde5bb")
+	)
+	(fp_text user "PCB EDGE"
+		(at 4.5 1.25 180)
+		(layer "F.Fab")
+		(uuid "7be3aec3-25b5-4832-a1a5-d4abe642b98f")
+		(effects
+			(font
+				(size 0.32 0.32)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.3 -2.66)
+		(size 0.45 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "3793c7e8-0746-45f1-926a-50e80174ec49")
+	)
+	(pad "2" smd rect
+		(at -0.65 -2.66)
+		(size 0.45 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "25210051-0b5d-43af-b0e4-b61a2afca20e")
+	)
+	(pad "3" smd rect
+		(at 0 -2.66)
+		(size 0.45 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "301d900e-492d-48ba-b7d8-8e723364ca64")
+	)
+	(pad "4" smd rect
+		(at 0.65 -2.66)
+		(size 0.45 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "9cf5a2a3-b562-41f9-b57d-e8696923d927")
+	)
+	(pad "5" smd rect
+		(at 1.3 -2.66)
+		(size 0.45 1.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "919d6be9-b007-4234-a1bc-9aeda6f9dc35")
+	)
+	(pad "S1" smd rect
+		(at -2.4875 -2.575)
+		(size 1.425 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "eb30181b-060c-4a6b-b479-9a405e6fb8e0")
+	)
+	(pad "S2" smd rect
+		(at 2.4875 -2.575)
+		(size 1.425 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "3aa3af48-ee62-471d-bea2-ce8fa8b5abb0")
+	)
+	(pad "S3" smd rect
+		(at -3.375 0)
+		(size 1.65 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "3397a907-98db-4f2a-a977-cd771511bb82")
+	)
+	(pad "S4" smd rect
+		(at -1.15 0)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "5f7b596b-1720-4916-b9aa-8fc879e2fd55")
+	)
+	(pad "S5" smd rect
+		(at 1.55 0)
+		(size 1 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "145255d4-c831-4e3b-a806-51593c15613d")
+	)
+	(pad "S6" smd rect
+		(at 3.375 0)
+		(size 1.65 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0762)
+		(uuid "8780e113-0007-4e15-b48d-65a6c98d04ae")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/47346-0001--3DModel-STEP-1.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

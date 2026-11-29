@@ -1,0 +1,366 @@
+(footprint "CMT103285SMTTR"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CMT-1032-85-SMT-TR-2")
+	(tags "Loudspeaker or Buzzer")
+	(property "Reference" "REF**"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "81bca3dd-227a-44d1-8b19-43abf03b03c3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "CMT103285SMTTR"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3e1a794a-e3f0-499e-9441-cb26eaa1cb26")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59bc7de0-f1d7-4a15-aa30-ee2c25b3a404")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Speakers & Transducers buzzer, 10 mm, 3.2 mm deep, M, 5 V, 85 dB, Surface Mount (SMT), Audio Transducer"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff6aa746-0cc7-460a-b25c-4f9aa876c439")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Height" "3.8"
+		(at 77.345 188.535 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d372f8e-ab6f-496d-957a-be0760fe56b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Name" "CUI Devices"
+		(at 77.345 188.535 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2993a6f-618d-4517-a6db-2ade5b087786")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer_Part_Number" "CMT-1032-85-SMT-TR"
+		(at 77.345 188.535 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c4657f0b-f33a-41f3-b4f3-302739b14c8d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Part Number" "490-CMT-1032-85SMTTR"
+		(at 77.345 188.535 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c986369-a083-4d27-ab6b-4dae2bf220df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/CUI-Devices/CMT-1032-85-SMT-TR?qs=P1JMDcb91o7okMZ5MHxvIw%3D%3D"
+		(at 77.345 188.535 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c1922a4-f012-4953-abae-35c039e13f38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetfile "minisumo-32u4-nrf24.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -5)
+		(end -4.5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fd6d49ca-eac6-436a-9967-f1aaae1fdf55")
+	)
+	(fp_line
+		(start -5 5)
+		(end -5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9c6221de-80f2-4671-95da-d5b46c033bc7")
+	)
+	(fp_line
+		(start -4.5 5)
+		(end -5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3b5b6e63-17bf-46a6-9e04-13428877bc9b")
+	)
+	(fp_line
+		(start 2 -5)
+		(end -2 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b0fa0ecd-dc22-4d00-aa93-e6852095c987")
+	)
+	(fp_line
+		(start 2 5)
+		(end -2 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8671b781-eb1a-40ac-bff2-881294ee0d9e")
+	)
+	(fp_line
+		(start 3.1 -6.2)
+		(end 3.1 -6.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0cd4d07c-8df3-4891-af78-a5c804ad852b")
+	)
+	(fp_line
+		(start 3.3 -6.2)
+		(end 3.3 -6.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8137c86e-3883-411f-a203-67db15b03a42")
+	)
+	(fp_line
+		(start 4.5 -5)
+		(end 5 -5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3dd3f7c-f271-4afa-8117-255ede763711")
+	)
+	(fp_line
+		(start 5 -5)
+		(end 5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cd9b3fa5-1a3b-4727-adaf-e05b4ad68922")
+	)
+	(fp_line
+		(start 5 5)
+		(end 4.5 5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51e46604-4321-4651-a800-122031118aec")
+	)
+	(fp_arc
+		(start 3.1 -6.2)
+		(mid 3.2 -6.3)
+		(end 3.3 -6.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "220aa8e9-d375-452b-ad79-dcdcdbed5290")
+	)
+	(fp_arc
+		(start 3.3 -6.2)
+		(mid 3.2 -6.1)
+		(end 3.1 -6.2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d7829d01-21ab-43bd-8a55-b95548cf8ab7")
+	)
+	(fp_line
+		(start -6 -6.7)
+		(end -6 6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b70dd2a-7136-417d-b7f5-037e54118646")
+	)
+	(fp_line
+		(start -6 6.7)
+		(end 6 6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "82569ec3-2966-47ab-acaa-6b4934669405")
+	)
+	(fp_line
+		(start 6 -6.7)
+		(end -6 -6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3bda8a53-b94a-4551-af3a-36d7dfc24f51")
+	)
+	(fp_line
+		(start 6 6.7)
+		(end 6 -6.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ce2309b4-1283-46f4-a1ad-e1d3531c82af")
+	)
+	(fp_line
+		(start -5 -5)
+		(end -5 5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "10db356c-f0f7-40ff-8d13-77bf3cdc1e8a")
+	)
+	(fp_line
+		(start -5 5)
+		(end 5 5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6423d52a-e497-4c67-ab95-c3e52ed65cba")
+	)
+	(fp_line
+		(start 5 -5)
+		(end -5 -5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "710c76e7-e194-48d5-9737-80d985b9411c")
+	)
+	(fp_line
+		(start 5 5)
+		(end 5 -5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95b3b80f-2735-45d2-ad1c-64e3fb3a1ac7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "eeedf612-2f61-40ef-9cc3-7fb016e0a72d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 3.2 -4.95 90)
+		(size 1.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e228ca4-5381-4f5b-848b-5aeb7bc18f07")
+	)
+	(pad "2" smd rect
+		(at 3.2 4.95 90)
+		(size 1.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e9efb7c9-1510-4be5-b2ff-30ab04fdb825")
+	)
+	(pad "3" smd rect
+		(at -3.2 4.95 90)
+		(size 1.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "84d7b48e-8a09-46dd-92e1-2c4d1e6eaf70")
+	)
+	(pad "4" smd rect
+		(at -3.2 -4.95 90)
+		(size 1.5 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0946ed90-62e2-4d5c-b54b-595d8cc90bb0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/CUI_DEVICES_CMT-1032-85-SMT-TR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 180)
+		)
+	)
+)
