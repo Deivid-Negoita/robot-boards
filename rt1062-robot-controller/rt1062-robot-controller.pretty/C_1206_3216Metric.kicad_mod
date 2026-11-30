@@ -9,7 +9,7 @@
 		(at 0.015 0.007 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "8a054b0e-d1d1-42b7-857a-ef8040ec7315")
+		(uuid "019bc7c8-8b47-4aa4-bfc6-dc5da99b6e8c")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "C_1206_3216Metric"
 		(at 0 1.85 0)
 		(layer "F.Fab")
-		(uuid "370cc183-8f78-4790-bc4b-e52be3937874")
+		(uuid "13264c8f-2a9e-406c-b8b7-f74c82341e80")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "919b794f-269f-4168-bda6-403ae722eb12")
+		(uuid "389dfb8c-90a2-4418-a359-a19e61484165")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3a6e9b47-bda1-4b98-929b-c8c413a699b3")
+		(uuid "4ccf6f7a-adeb-49fa-aa70-46ac2ccdf4c1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -168,14 +168,14 @@
 		(at -1.475 0)
 		(size 1.15 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.217391)
+		(roundrect_rratio 0.2173913043)
 		(uuid "22290b18-a9a7-4266-a3e2-e4019fcf0e77")
 	)
 	(pad "2" smd roundrect
 		(at 1.475 0)
 		(size 1.15 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.217391)
+		(roundrect_rratio 0.2173913043)
 		(uuid "706e04f7-2f3e-4396-8415-fb88c0a525a2")
 	)
 	(embedded_fonts no)

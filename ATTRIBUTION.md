@@ -1,6 +1,6 @@
 # Attribution
 
-`rt1062-robot-controller/` builds on the Teensy 4.1 KiCad example project by Jens Chr Brynildsen, https://github.com/jenschr/Teensy-4.1-example, which follows PJRC's Teensy 4.1 reference schematic. The MIMXRT1062 core, the MKL02Z32 bootloader chip and the W25Q64 flash circuit come from that project. The motor drivers, servo outputs, IMU, microphone, power stage and board layout were added on top.
+`rt1062-robot-controller/` builds on the Teensy 4.1 KiCad example project by Jens Chr Brynildsen, https://github.com/jenschr/Teensy-4.1-example, which follows PJRC's Teensy 4.1 reference schematic. The MIMXRT1062 core, the MKL02Z32 bootloader chip and the W25Q64 flash circuit come from that project. The motor drivers, IMU, power stage and board layout were added on top.
 
 The original licence is reproduced below as it requires.
 

@@ -4,7 +4,7 @@ Seven printed circuit boards I designed for competition robots, from a 10 mm tim
 
 | | |
 |---|---|
-| [![RT1062 robot controller](docs/rt1062-robot-controller-iso.png)](rt1062-robot-controller/) **[RT1062 robot controller](rt1062-robot-controller/)** i.MX RT1062 Cortex-M7, four motor drivers, 32 servo channels, IMU | [![Dual 6 A motor controller with radio](docs/minisumo-32u4-nrf24-iso.png)](minisumo-32u4-nrf24/) **[Dual 6 A motor controller with radio](minisumo-32u4-nrf24/)** ATmega32U4, two 6 A TLE9201 drivers, 2.4 GHz nRF24 link |
+| [![RT1062 robot controller](docs/rt1062-robot-controller-iso.png)](rt1062-robot-controller/) **[RT1062 robot controller](rt1062-robot-controller/)** i.MX RT1062 Cortex-M7, four motor drivers and an IMU on 70 x 30 mm | [![Dual 6 A motor controller with radio](docs/minisumo-32u4-nrf24-iso.png)](minisumo-32u4-nrf24/) **[Dual 6 A motor controller with radio](minisumo-32u4-nrf24/)** ATmega32U4, two 6 A TLE9201 drivers, 2.4 GHz nRF24 link |
 | [![Dual 6 A motor controller](docs/minisumo-32u4-tle9201-iso.png)](minisumo-32u4-tle9201/) **[Dual 6 A motor controller](minisumo-32u4-tle9201/)** ATmega32U4, two 6 A TLE9201 drivers, on-board buck supply | [![40 x 20 mm dual-motor controller](docs/microsumo-32u4-drv8411-iso.png)](microsumo-32u4-drv8411/) **[40 x 20 mm dual-motor controller](microsumo-32u4-drv8411/)** ATmega32U4, DRV8411 and a 5 V regulator on 0.1-inch pins |
 | [![20 x 20 mm robot controller](docs/nanosumo-32u4-drv8833-iso.png)](nanosumo-32u4-drv8833/) **[20 x 20 mm robot controller](nanosumo-32u4-drv8833/)** ATmega32U4 and DRV8833, a full robot brain on 20 x 20 mm | [![ToF sensor](docs/tof-sensor-attiny85-vl6180x-iso.png)](tof-sensor-attiny85-vl6180x/) **[ToF distance sensor](tof-sensor-attiny85-vl6180x/)** VL6180X with an ATtiny85 on 10 x 9 mm |
 | [![IR proximity sensor](docs/ir-proximity-sensor-attiny85-iso.png)](ir-proximity-sensor-attiny85/) **[IR proximity sensor](ir-proximity-sensor-attiny85/)** modulated IR opponent detector | |
@@ -13,7 +13,7 @@ Seven printed circuit boards I designed for competition robots, from a 10 mm tim
 
 | Board | Size | Copper layers | Parts | Main ICs |
 |---|---|---|---|---|
-| [RT1062 robot controller](rt1062-robot-controller/) | 139.2 x 30.1 mm | 4 | 193 | MIMXRT1062, MKL02Z32, 4x MP6615, 2x PCA9685, LSM6DSOX, W25Q64 |
+| [RT1062 robot controller](rt1062-robot-controller/) | 70.0 x 30.0 mm | 4 | 136 | MIMXRT1062, MKL02Z32, 4x MP6615, LSM6DSOX, W25Q64, SY8303 |
 | [Dual 6 A motor controller with radio](minisumo-32u4-nrf24/) | 80.5 x 30.8 mm | 4 | 109 | ATmega32U4, nRF24L01, 2x TLE9201, SY8303 |
 | [Dual 6 A motor controller](minisumo-32u4-tle9201/) | 56 x 23 mm | 4 | 66 | ATmega32U4, 2x TLE9201, SY8303 |
 | [40 x 20 mm dual-motor controller](microsumo-32u4-drv8411/) | 40 x 20 mm | 4 | 37 | ATmega32U4, DRV8411, LM1117-5.0 |

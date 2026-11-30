@@ -6,9 +6,10 @@
 	(descr "6.3 x 11.2.")
 	(tags "Capacitor Polarised")
 	(property "Reference" "REF**"
-		(at 1.25 -4.168658 0)
+		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0435d6e7-77c2-44b0-be98-ea063221c0e4")
+		(hide yes)
+		(uuid "7818079e-3a43-46d2-b62c-5c0a7420f1d2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +21,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "f30b853b-5003-42ed-8e97-7ca246fda174")
+		(uuid "9028bf2a-4d84-42e5-8272-137a9fd3a7ef")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "352997a9-dab5-435b-ac7b-8548520663c4")
+		(uuid "5e0c6fa4-cba3-4c3d-a711-3745c56d868f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "00fcbe75-bbc4-4e96-9563-c13672a4db0a")
+		(uuid "d86801de-434f-4634-83fc-472b7e7a438b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,7 +55,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6232831f-20f7-4343-a610-7e6ce96293b8")
+		(uuid "ee69d22d-ba82-4702-a20a-cd68ce63e976")
 		(effects
 			(font
 				(size 1 1)
@@ -66,7 +67,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "f16b8f68-3d70-4f9e-8162-1451a5367299")
+		(uuid "3d94b8e7-6adc-40f5-9f35-e003e6acc901")
 		(effects
 			(font
 				(size 1 1)
@@ -78,7 +79,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c43e98ca-05ab-424c-9b09-0e44f0485185")
+		(uuid "e01232e1-55ce-4adf-b10e-269345dc9e02")
 		(effects
 			(font
 				(size 1 1)
@@ -90,7 +91,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7a0f7a86-e424-4e2d-a4ba-f922a30385f1")
+		(uuid "f653cf01-111b-48fa-9f2c-b8a7a0b6694c")
 		(effects
 			(font
 				(size 1 1)
@@ -102,7 +103,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d627faac-e502-4c14-8306-78bc2d9bc6c9")
+		(uuid "de89c257-900d-4bf4-bda0-f7647771e292")
 		(effects
 			(font
 				(size 1 1)
@@ -122,7 +123,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "d6e7c9e1-c274-4edd-8015-b3fed39c23aa")
+		(uuid "02b341f9-6490-4188-9c48-5275a52ad96b")
 	)
 	(fp_circle
 		(center 1.25 0)
@@ -133,12 +134,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "b4843cd2-6b8e-46e9-80bb-2924ccb425cc")
+		(uuid "65e253ec-d62a-43fb-b249-7aa0cb952652")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "12ce874f-73aa-4645-8c88-6d18de8f0206")
+		(uuid "7396a3b9-33bc-451a-b789-cd72d424986c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -152,7 +153,7 @@
 		(drill 0.75)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "3005ffee-6818-4a98-b86a-ffa07d78ab96")
+		(uuid "c61fba2a-1316-4ac9-a650-d46ae7b452f5")
 	)
 	(pad "2" thru_hole circle
 		(at 2.5 0)
@@ -160,7 +161,7 @@
 		(drill 0.75)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ba8c1d08-dc21-4164-80bf-005a2d1171ab")
+		(uuid "7966d5a1-90f7-464b-879f-3c209971e49f")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3d/EEU-FM1H560.stp"
