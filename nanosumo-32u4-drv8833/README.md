@@ -1,8 +1,8 @@
-# Nanosumo controller
+# 20 x 20 mm robot controller
 
 ![3D view](../docs/nanosumo-32u4-drv8833-iso.png)
 
-A complete robot controller on 20 x 20 mm and four layers, for the nanosumo class where the whole robot fits in a 2.5 cm cube.
+A complete robot controller on 20 x 20 mm and four layers, small enough for a robot that fits in a 2.5 cm cube.
 
 ## What is on it
 

@@ -1,8 +1,8 @@
-# Microsumo controller
+# 40 x 20 mm dual-motor controller
 
 ![3D view](../docs/microsumo-32u4-drv8411-iso.png)
 
-A 40 x 20 mm, four-layer controller with two rows of 0.1-inch pins, sized for a 5 x 5 cm microsumo robot.
+A 40 x 20 mm, four-layer controller with two rows of 0.1-inch pins, sized for a robot that fits in a 5 x 5 cm square.
 
 ## What is on it
 

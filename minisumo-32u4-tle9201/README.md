@@ -1,8 +1,8 @@
-# Minisumo controller
+# Dual 6 A motor controller
 
 ![3D view](../docs/minisumo-32u4-tle9201-iso.png)
 
-A 56 x 23 mm, four-layer minisumo controller with two high-current motor drivers and its own switching supply.
+A 56 x 23 mm, four-layer robot controller with two 6 A motor drivers and its own switching supply.
 
 ## What is on it
 

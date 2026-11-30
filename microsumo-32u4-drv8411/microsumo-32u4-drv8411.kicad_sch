@@ -5,7 +5,7 @@
 	(uuid "d370cf6b-2d23-4d0b-8fd1-f852ce39f0c9")
 	(paper "A3")
 	(title_block
-		(title "Micro-sumo controller, ATmega32U4 + DRV8411")
+		(title "40 x 20 mm dual-motor controller, ATmega32U4 + DRV8411")
 		(date "2026-11-29")
 		(rev "1.0")
 		(company "Deivid Bogdan Negoita")

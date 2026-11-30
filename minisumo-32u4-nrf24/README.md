@@ -1,8 +1,8 @@
-# Minisumo controller with nRF24 radio
+# Dual 6 A motor controller with radio
 
 ![3D view](../docs/minisumo-32u4-nrf24-iso.png)
 
-An 80 x 31 mm, four-layer controller for a minisumo robot and a 2.4 GHz radio link.
+An 80 x 31 mm, four-layer controller with two 6 A motor drivers and a 2.4 GHz radio link.
 
 ## What is on it
 

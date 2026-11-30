@@ -5,7 +5,7 @@
 	(uuid "7bb34107-be41-4814-a330-ea16a1b4b4cf")
 	(paper "A3")
 	(title_block
-		(title "Nano-sumo controller, ATmega32U4 + DRV8833")
+		(title "20 x 20 mm robot controller, ATmega32U4 + DRV8833")
 		(date "2026-11-29")
 		(rev "1.0")
 		(company "Deivid Bogdan Negoita")

@@ -5,7 +5,7 @@
 	(uuid "8e1740ea-24ea-4585-a772-ff8117ddcb64")
 	(paper "A3")
 	(title_block
-		(title "Mini-sumo controller, ATmega32U4 + TLE9201")
+		(title "Dual 6 A motor controller, ATmega32U4 + TLE9201")
 		(date "2026-11-29")
 		(rev "1.0")
 		(company "Deivid Bogdan Negoita")
